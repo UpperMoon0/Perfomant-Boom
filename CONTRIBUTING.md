@@ -28,7 +28,7 @@ After republishing the same version, refresh the consumer's dependencies before 
 - Preserve each target's block lifecycle, lighting, dirty-state and chunk semantics using its actual vanilla/loader sources.
 - Keep ordinary explosion behavior separate from the administrative no-drop terrain policy.
 - Maintain a single runtime owner of the terrain scopes, budgets and mixins. Consumers depend on Boom rather than shading copies.
-- Update [the source audit](docs/multiversion-audit.md), [API reference](docs/API_REFERENCE.md) and tests when those contracts change.
+- Update [API reference](docs/API_REFERENCE.md) and tests when those contracts change.
 
 ## Documentation and releases
 

@@ -59,4 +59,4 @@ The current shared terrain allowance is 3,000 changes, 45,000 scans, one chunk r
 
 The no-drop adapters cover vanilla container cleanup and version-specific boundary behavior. This does not guarantee every modded block's custom side effects or protection hooks. External fluid sources can refill a cleared volume. The consumer's saved progress, not the ordinary scheduler queue, supplies restart continuity.
 
-For the tested fixtures and exact-version source basis, see [TESTING.md](../TESTING.md) and [multiversion-audit.md](multiversion-audit.md).
+For the tested fixtures and exact-version source basis, see [TESTING.md](../TESTING.md).

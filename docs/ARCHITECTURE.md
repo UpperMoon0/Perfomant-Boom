@@ -28,4 +28,4 @@ Consumers own stage timing, saved progress, readiness/cancellation, chunk owners
 
 ## Semantic boundaries
 
-Ordinary explosion processing and administrative no-drop terrain clearing are distinct. Keep their callback/drop policies explicit. Do not infer one version's flags, build-height bounds, damage API or removal lifecycle from another. Record verified source differences in [multiversion-audit.md](multiversion-audit.md).
+Ordinary explosion processing and administrative no-drop terrain clearing are distinct. Keep their callback/drop policies explicit. Do not infer one version's flags, build-height bounds, damage API or removal lifecycle from another.
